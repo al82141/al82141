@@ -1,23 +1,32 @@
-Olá, sou o Pedro
+# Olá, sou o Pedro
 
-Licenciado em Engenharia Informática na Universidade de Trás-os-Montes e Alto Douro, a orientar o percurso para robótica, visão por computador e sistemas autónomos, com foco na ligação entre software e o mundo físico.
+Licenciado em Engenharia Informática pela Universidade de Trás-os-Montes e Alto Douro (UTAD), a orientar o percurso para **Robótica, Visão por Computador e Sistemas Autónomos**, com foco na ponte entre software de controlo e o mundo físico.
 
-Em destaque: MoveMatch VR
+---
 
-Protótipo de análise comparativa de movimentos humanos em tempo real e Realidade Virtual.
+### Em destaque: MoveMatch VR
 
-Visão Computacional e Tracking - deteção e extração de 22 keypoints em tempo real com MediaPipe Pose e OpenCV, aplicando suavização por média móvel e invariância à escala · Cinemática Articular - cálculo vetorial de ângulos articulares 2D/3D no vértice de três pontos, score híbrido (média + piores articulações) e perfis por exercício · Alinhamento Temporal - Dynamic Time Warping (DTW) offline e janela deslizante em tempo real com auto-sincronização a variações de ritmo (96% a 100% de similaridade) · Integração Python e Unity - comunicação por sockets UDP de baixa latência em modo headless alimentando renderização 3D, esqueleto interativo e HUD no Unity 6 (C#) · Validação Automatizada - 12 testes automáticos cobrindo integridade, deteção localizada de erro e robustez à velocidade
+**Protótipo de análise comparativa e cinemática de movimentos humanos em tempo real e Realidade Virtual.**[cite: 3, 4]
 
-Repositório: [github.com/al82141/MoveMatch_VR](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fal82141%2FMoveMatch_VR)
+- **Visão Computacional & Tracking:** Deteção e extração de 22 keypoints corporais em tempo real com **MediaPipe Pose** e **OpenCV**, aplicando suavização por média móvel exponencial e invariância à escala corporal[cite: 3, 4].
+- **Cinemática Articular & Score Híbrido:** Cálculo vetorial de ângulos articulares 2D/3D no vértice de três pontos, combinado com avaliação híbrida (50% desvio médio + 50% piores articulações) e perfis específicos por exercício[cite: 3, 4].
+- **Alinhamento Temporal Adaptativo:** Sincronização offline via **Dynamic Time Warping (DTW)** e alinhamento em tempo real por janela deslizante com auto-sincronização robusta a variações de ritmo (96%–100% de similaridade)[cite: 3, 4].
+- **Integração Python <-> Unity:** Arquitetura cliente-servidor por **sockets UDP** de baixa latência, permitindo ao motor Python operar *headless* em segundo plano enquanto alimenta a renderização 3D, esqueleto interativo e HUD no Unity 6 (C#)[cite: 3, 4].
+- **Validação Automatizada:** Bateria de 12 testes automáticos cobrindo integridade de referências, deteção localizada de erros e auto-sincronização a meio do exercício[cite: 3, 4].
 
-Outros Projetos
+[Ver Repositório MoveMatch VR](https://github.com/al82141/MoveMatch_VR)
 
-MemoryTag - aplicação móvel em Flutter e Firebase para apoio a cuidadores e perda de memória, com integração de etiquetas NFC, QR codes e acessibilidade TTS[cite: 2] · VilaMarket - plataforma Full-Stack em ASP.NET Core 8.0 MVC, Entity Framework Core, SQL Server e deploy no Microsoft Azure · VilaGrade - aplicação desktop em C#, WPF (.NET 9), arquitetura MVVM e persistência de dados em XML
+---
 
-Stack
+### Stack Técnica
 
-Linguagens: Python · C# · C · C++ · Dart · SQL · Visão e VR: OpenCV · MediaPipe · Unity 3D / VR · NumPy · Frameworks e Mobile: Flutter · ASP.NET Core · WPF · Entity Framework Core[cite: 2] · Infra e Cloud: Microsoft Azure · Firebase · SQL Server · Linux · Git[cite: 2]
+- **Linguagens:** C/C++ · Python · C# · Dart · SQL
+- **Visão Computacional & Gráficos:** OpenCV · MediaPipe · Unity 3D / VR · NumPy[cite: 3, 4]
+- **Frameworks & Mobile:** Flutter · .NET / ASP.NET Core · WPF (MVVM) · Entity Framework Core[cite: 2]
+- **Cloud, Bases de Dados & Infra:** Microsoft Azure · Firebase / Firestore · SQL Server · Git & GitHub · Linux[cite: 2]
 
-Contacto
+---
 
-LinkedIn: [linkedin.com/in/pedro-fernandes-engr](https://www.google.com/search?q=https%3A%2F%2Flinkedin.com%2Fin%2Fpedro-fernandes-engr) 
+### Contacto
+
+- **LinkedIn:** [linkedin.com/in/pedro-fernandes-engr](https://www.linkedin.com/in/pedro-fernandes-engr)
